@@ -1,0 +1,15 @@
+.Table{
+border:2px solid black;
+padding: 2px;
+margin:2px;
+font-size: large;
+font-weight: bold;
+
+}
+td{
+    border: 1px solid black;
+}
+
+#th{column-span: 5;
+    text-align: center;
+}
